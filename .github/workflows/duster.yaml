@@ -64,7 +64,7 @@ jobs:
       group: tag-bump-authos-duster
       cancel-in-progress: false
     steps:
-      - uses: stevetosak/hetzner-cloud-infra/.github/actions/tag-bump@master
+      - uses: stevetosak/kluster/.github/actions/tag-bump@master
         with:
           private-key: ${{ secrets.TAG_BUMP_APP_KEY }}
           overlay-dir: projects/authos/duster/manifests/overlays/dev

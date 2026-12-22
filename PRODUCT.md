@@ -68,7 +68,7 @@ easily" is the entire claim, now demonstrated by Duster's first real cluster dep
 - **Live:** app at `https://authos.tosak.net`, API at `https://authos-api.tosak.net`
   (note: **not** `api.authos.tosak.net`), Duster in-cluster in the `authos` namespace on
   a shared cluster Redis.
-- **Deploy model:** Docker Hub images → a private infra repo (`hetzner-cloud-infra`)
+- **Deploy model:** Docker Hub images → the public infra repo (`stevetosak/kluster`)
   Kustomize overlay → ArgoCD GitOps on a Hetzner Kubernetes cluster. Every deploy is
   gated on the e2e suite; nothing ships from `master` unless the stack suite is green.
 - **Planned surfaces:** a guided walkthrough demo at `authos-demo.tosak.net`; a
